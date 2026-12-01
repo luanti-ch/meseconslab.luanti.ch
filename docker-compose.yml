@@ -2,7 +2,7 @@ version: "2"
 
 services:
  luanti-meseconslab:
-  image: ghcr.io/luanti-org/luanti:5.18.0
+  image: ghcr.io/luanti-org/luanti:5.18.1
   restart: always
   user: root
   volumes:
